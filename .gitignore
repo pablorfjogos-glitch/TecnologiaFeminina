@@ -1,0 +1,10 @@
+#Sistema Operacional
+.DS_Store
+Thumbs.db
+ 
+#Editor
+.vscode/settings.json
+ 
+#Arquivos Temporarios
+*.Temp
+*.log
